@@ -1,4 +1,4 @@
-# 1).Pseudocódigo de los métodos identificados
+# 1.Pseudocódigo de los métodos identificados
 
 ## Métodos identificados:
 - **esMayorDeEdad()**
@@ -48,7 +48,7 @@ Begin
         Retornar Falso
 End
 
-# 2).Variables relevantes para probar los métodos
+# 2.Variables relevantes para probar los métodos
 
 Las variables clave para probar el funcionamiento del programa (y en particular los métodos **esMayorDeEdad**, **esEuropea**, y **puedeMatricularseEnDoctorado**) son:
 
@@ -76,7 +76,7 @@ Las variables clave para probar el funcionamiento del programa (y en particular 
 8. **Correo electrónico** (Cadena de texto)  
    - Similar al teléfono, no impacta en la lógica de los métodos.
 
-# 3). Valores de prueba para las variables
+# 3. Valores de prueba para las variables
 
 Para cada técnica vista en teoría (**combinatoria**, **each-use**, y **pairwise**), los valores de prueba pueden ser definidos como sigue:
 
@@ -97,8 +97,6 @@ Consideramos todas las combinaciones posibles de los valores de las variables. P
 - **Certificación de inglés:**
   - `"A1"`, `"A2"`, `"B1"`, `"B2"`, `"C1"`, `"C2"`, `"NULO"`.
 
----
-
 ## Each-use (Cada valor una vez)
 Buscamos cubrir al menos una vez cada valor posible de cada variable, independientemente de las combinaciones:
 
@@ -114,8 +112,6 @@ Buscamos cubrir al menos una vez cada valor posible de cada variable, independie
 - **Certificación de inglés:**
   - Ejemplo: `"C1"`, `"NULO"` (cubre el nivel más alto y el caso de no tener certificación).
 
----
-
 ## Pairwise (Combinación por pares)
 En esta técnica, cubrimos todas las combinaciones de pares de valores entre las variables:
 
@@ -127,7 +123,7 @@ En esta técnica, cubrimos todas las combinaciones de pares de valores entre las
 
 En la cobertura **pairwise**, el número de casos se reduce significativamente, ya que solo necesitamos cubrir todas las combinaciones de pares posibles entre las variables.
 
-# 4). Valores de prueba para las variables
+# 4. Valores de prueba para las variables
 
 Para cada técnica vista en teoría (**combinatoria**, **each-use**, y **pairwise**), los valores de prueba pueden ser definidos como sigue:
 
@@ -148,8 +144,6 @@ Consideramos todas las combinaciones posibles de los valores de las variables. P
 - **Certificación de inglés:**
   - `"A1"`, `"A2"`, `"B1"`, `"B2"`, `"C1"`, `"C2"`, `"NULO"`.
 
----
-
 ## Each-use (Cada valor una vez)
 Buscamos cubrir al menos una vez cada valor posible de cada variable, independientemente de las combinaciones:
 
@@ -165,8 +159,6 @@ Buscamos cubrir al menos una vez cada valor posible de cada variable, independie
 - **Certificación de inglés:**
   - Ejemplo: `"C1"`, `"NULO"` (cubre el nivel más alto y el caso de no tener certificación).
 
----
-
 ## Pairwise (Combinación por pares)
 En esta técnica, cubrimos todas las combinaciones de pares de valores entre las variables:
 
@@ -178,7 +170,7 @@ En esta técnica, cubrimos todas las combinaciones de pares de valores entre las
 
 En la cobertura **pairwise**, el número de casos se reduce significativamente, ya que solo necesitamos cubrir todas las combinaciones de pares posibles entre las variables.
 
-# 5). Conjunto de casos de prueba para cumplir con Each Use (Cada valor una vez)
+# 5. Conjunto de casos de prueba para cumplir con Each Use (Cada valor una vez)
 
 El objetivo de la cobertura **"Each Use"** (o **"Every Use"**) es asegurar que cada valor posible de una variable o condición se pruebe al menos una vez. En este caso, debemos cubrir los valores posibles de las variables de entrada utilizadas en el programa y asegurarnos de que cada valor se emplee al menos una vez en los casos de prueba.
 
@@ -196,8 +188,6 @@ El objetivo de la cobertura **"Each Use"** (o **"Every Use"**) es asegurar que c
 4. **Titulación** (3 valores):  
    `NULO`, `Máster`, `Doctorado`
 
----
-
 ## Conjunto de casos de prueba para Each Use:
 | Caso de prueba | Nacionalidad | Certificación Inglés | Edad          | Titulación |
 |----------------|--------------|-----------------------|---------------|------------|
@@ -212,15 +202,13 @@ El objetivo de la cobertura **"Each Use"** (o **"Every Use"**) es asegurar que c
 | Caso 9         | CHE          | A1                   | Mayor         | Doctorado  |
 | Caso 10        | AUT          | A2                   | Menor         | NULO       |
 
----
-
 ## Explicación del conjunto de pruebas:
 El conjunto de pruebas ha sido diseñado de forma que cada valor de las variables se utiliza al menos una vez en el conjunto de casos de prueba.  
 
 - Cada caso de prueba cubre una combinación única de valores para las variables **Nacionalidad**, **Certificación de inglés**, **Edad** y **Titulación**.  
 - Esto asegura que cada uno de los valores de entrada se utilice al menos una vez en el conjunto de pruebas, cumpliendo así el principio de **"Each Use"** o **"Cada valor una vez"**.
 
-# 6). Conjuntos de pruebas para alcanzar cobertura pairwise
+# 6. Conjuntos de pruebas para alcanzar cobertura pairwise
 
 La cobertura **pairwise** busca cubrir todas las combinaciones posibles de pares de valores entre las variables de entrada. El objetivo es asegurar que todas las interacciones entre dos factores sean probadas al menos una vez.
 
@@ -243,8 +231,6 @@ Las variables que influencian las decisiones del programa son:
 
 Con estas variables, el número de combinaciones es elevado, pero utilizando el algoritmo **pairwise** podemos generar un conjunto mínimo de combinaciones que cubran todas las combinaciones de pares.
 
----
-
 ## Variables y sus valores
 1. **Nacionalidad** (10 valores):  
    `ESP`, `FRA`, `DEU`, `ITA`, `POR`, `NLD`, `BEL`, `LUX`, `CHE`, `AUT`
@@ -258,8 +244,6 @@ Con estas variables, el número de combinaciones es elevado, pero utilizando el 
 
 4. **Titulación** (3 valores):  
    `NULO`, `Máster`, `Doctorado`
-
----
 
 ## Ejemplo de combinaciones pairwise generadas
 Con el algoritmo **PICT2**, podemos generar un conjunto de pruebas que minimiza el número de casos, pero asegura que todos los pares se prueben. Algunas combinaciones posibles son:
@@ -277,18 +261,14 @@ Con el algoritmo **PICT2**, podemos generar un conjunto de pruebas que minimiza 
 | CHE          | A1                   | Mayor        | Máster      |
 | AUT          | B2                   | Menor        | NULO        |
 
----
-
 ## Explicación del conjunto de pruebas
 Este conjunto de pruebas cubre todas las combinaciones posibles de pares de variables relevantes en el código.  
 
 Al usar el algoritmo **pairwise**, logramos reducir significativamente el número de pruebas necesarias, mientras aseguramos que todas las interacciones entre pares de variables sean evaluadas al menos una vez.
 
-# 7). Conjunto de casos de prueba para cobertura de decisiones
+# 7. Conjunto de casos de prueba para cobertura de decisiones
 
 La cobertura de decisiones se enfoca en asegurar que cada decisión dentro del código sea probada en todas sus posibles ramas. Es decir, para cada condicional (`if`, `switch`, etc.), debemos asegurarnos de que tanto la rama "verdadera" como la "falsa" se ejecuten.
-
----
 
 ## Decisiones relevantes en el código
 
@@ -318,18 +298,14 @@ Esta decisión es "verdadera" si la persona tiene una titulación de Máster o D
 
 Cada uno de estos casos cubre una decisión en las distintas ramas del programa. Es importante asegurarse de probar cada camino de cada condicional.
 
-# 8). Conjunto de casos de prueba para cobertura MC/DC (Modified Condition/Decision Coverage)
+# 8. Conjunto de casos de prueba para cobertura MC/DC (Modified Condition/Decision Coverage)
 
 La cobertura MC/DC asegura que cada condición dentro de una decisión ha sido evaluada de manera independiente, es decir, se cubren todas las combinaciones donde una condición cambia su valor (de verdadero a falso) mientras que las demás condiciones permanecen constantes.
-
----
 
 ## Condiciones relevantes:
 1. **Es mayor de edad**: Condición `fechaNacimiento >= 18 años`
 2. **Es europea**: Condición `nacionalidad está en la lista de países europeos`
 3. **Puede matricularse en doctorado**: Condición `titulación es "Máster" o "Doctorado"`
-
----
 
 ## Casos de prueba:
 Para lograr MC/DC, necesitamos diseñar casos donde se pueda cambiar cada condición por sí sola. Aquí se presentan los casos que alcanzan esta cobertura:
@@ -349,7 +325,7 @@ Para lograr MC/DC, necesitamos diseñar casos donde se pueda cambiar cada condic
 
 Estos casos de prueba aseguran que cada condición dentro de una decisión haya tenido el impacto necesario en el resultado final, alcanzando la cobertura MC/DC.
 
-# 9). Comentarios sobre los casos de prueba
+# 9. Comentarios sobre los casos de prueba
 
 ## 1. Combinatoria total (420 casos)
 **Descripción**: Cubre todas las combinaciones posibles de las variables de entrada (nacionalidad, certificación de inglés, edad, titulación).  
@@ -357,23 +333,17 @@ Estos casos de prueba aseguran que cada condición dentro de una decisión haya 
 **Ventaja**: Garantiza una cobertura exhaustiva de todas las combinaciones.  
 **Desventaja**: El número de pruebas es muy elevado, lo que puede ser ineficiente y costoso.
 
----
-
 ## 2. Each-Use (10 casos)
 **Descripción**: Cubre al menos una vez cada valor posible de cada variable.  
 **Total de casos**: 10  
 **Ventaja**: Permite una cobertura básica de valores con un número reducido de pruebas.  
 **Desventaja**: No cubre combinaciones o interacciones entre variables.
 
----
-
 ## 3. Pairwise (10 casos)
 **Descripción**: Cubre todas las combinaciones posibles de pares de valores entre las variables relevantes (nacionalidad, certificación de inglés, edad, titulación).  
 **Total de casos**: 10  
 **Ventaja**: Genera el mínimo número de casos necesarios para cubrir todas las combinaciones de pares, garantizando eficiencia sin perder cobertura importante.  
 **Desventaja**: No cubre combinaciones de tres o más variables a la vez.
-
----
 
 ## Conclusión sobre la cobertura:
 - **Each-Use** es útil para asegurar que todos los valores de las variables se prueben, pero no cubre las interacciones entre ellas.
