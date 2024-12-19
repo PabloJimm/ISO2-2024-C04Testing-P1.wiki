@@ -12,7 +12,7 @@
 **Output:** `boolean`  
 
 **Pseudocódigo:**
-```plaintext
+
 Begin
     Calcular años = Fecha actual - fechaNacimiento
     Si años >= 18 entonces
@@ -26,7 +26,7 @@ End
 **Output:** `boolean`  
 
 **Pseudocódigo:**
-```plaintext
+
 Begin
     Crear una lista de códigos europeos permitidos
     Si nacionalidad está en la lista entonces
@@ -40,7 +40,7 @@ End
 **Output:** `boolean`  
 
 **Pseudocódigo:**
-```plaintext
+
 Begin
     Si titulacion es "Master" o "Doctorado" (case insensitive) entonces
         Retornar Verdadero
