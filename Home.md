@@ -76,7 +76,7 @@ Las variables clave para probar el funcionamiento del programa (y en particular 
 8. **Correo electrónico** (Cadena de texto)  
    - Similar al teléfono, no impacta en la lógica de los métodos.
 
-#3). Valores de prueba para las variables
+# 3). Valores de prueba para las variables
 
 Para cada técnica vista en teoría (**combinatoria**, **each-use**, y **pairwise**), los valores de prueba pueden ser definidos como sigue:
 
