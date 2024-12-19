@@ -127,7 +127,7 @@ En esta técnica, cubrimos todas las combinaciones de pares de valores entre las
 
 En la cobertura **pairwise**, el número de casos se reduce significativamente, ya que solo necesitamos cubrir todas las combinaciones de pares posibles entre las variables.
 
-#4). Valores de prueba para las variables
+# 4). Valores de prueba para las variables
 
 Para cada técnica vista en teoría (**combinatoria**, **each-use**, y **pairwise**), los valores de prueba pueden ser definidos como sigue:
 
@@ -178,7 +178,7 @@ En esta técnica, cubrimos todas las combinaciones de pares de valores entre las
 
 En la cobertura **pairwise**, el número de casos se reduce significativamente, ya que solo necesitamos cubrir todas las combinaciones de pares posibles entre las variables.
 
-#5). Conjunto de casos de prueba para cumplir con Each Use (Cada valor una vez)
+# 5). Conjunto de casos de prueba para cumplir con Each Use (Cada valor una vez)
 
 El objetivo de la cobertura **"Each Use"** (o **"Every Use"**) es asegurar que cada valor posible de una variable o condición se pruebe al menos una vez. En este caso, debemos cubrir los valores posibles de las variables de entrada utilizadas en el programa y asegurarnos de que cada valor se emplee al menos una vez en los casos de prueba.
 
@@ -220,7 +220,7 @@ El conjunto de pruebas ha sido diseñado de forma que cada valor de las variable
 - Cada caso de prueba cubre una combinación única de valores para las variables **Nacionalidad**, **Certificación de inglés**, **Edad** y **Titulación**.  
 - Esto asegura que cada uno de los valores de entrada se utilice al menos una vez en el conjunto de pruebas, cumpliendo así el principio de **"Each Use"** o **"Cada valor una vez"**.
 
-#6). Conjuntos de pruebas para alcanzar cobertura pairwise
+# 6). Conjuntos de pruebas para alcanzar cobertura pairwise
 
 La cobertura **pairwise** busca cubrir todas las combinaciones posibles de pares de valores entre las variables de entrada. El objetivo es asegurar que todas las interacciones entre dos factores sean probadas al menos una vez.
 
@@ -284,7 +284,7 @@ Este conjunto de pruebas cubre todas las combinaciones posibles de pares de vari
 
 Al usar el algoritmo **pairwise**, logramos reducir significativamente el número de pruebas necesarias, mientras aseguramos que todas las interacciones entre pares de variables sean evaluadas al menos una vez.
 
-#7). Conjunto de casos de prueba para cobertura de decisiones
+# 7). Conjunto de casos de prueba para cobertura de decisiones
 
 La cobertura de decisiones se enfoca en asegurar que cada decisión dentro del código sea probada en todas sus posibles ramas. Es decir, para cada condicional (`if`, `switch`, etc.), debemos asegurarnos de que tanto la rama "verdadera" como la "falsa" se ejecuten.
 
@@ -318,7 +318,7 @@ Esta decisión es "verdadera" si la persona tiene una titulación de Máster o D
 
 Cada uno de estos casos cubre una decisión en las distintas ramas del programa. Es importante asegurarse de probar cada camino de cada condicional.
 
-#8). Conjunto de casos de prueba para cobertura MC/DC (Modified Condition/Decision Coverage)
+# 8). Conjunto de casos de prueba para cobertura MC/DC (Modified Condition/Decision Coverage)
 
 La cobertura MC/DC asegura que cada condición dentro de una decisión ha sido evaluada de manera independiente, es decir, se cubren todas las combinaciones donde una condición cambia su valor (de verdadero a falso) mientras que las demás condiciones permanecen constantes.
 
@@ -349,7 +349,7 @@ Para lograr MC/DC, necesitamos diseñar casos donde se pueda cambiar cada condic
 
 Estos casos de prueba aseguran que cada condición dentro de una decisión haya tenido el impacto necesario en el resultado final, alcanzando la cobertura MC/DC.
 
-#9). Comentarios sobre los casos de prueba
+# 9). Comentarios sobre los casos de prueba
 
 ## 1. Combinatoria total (420 casos)
 **Descripción**: Cubre todas las combinaciones posibles de las variables de entrada (nacionalidad, certificación de inglés, edad, titulación).  
