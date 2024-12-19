@@ -12,6 +12,7 @@
 **Output:** `boolean`  
 
 **Pseudocódigo:**
+
 ```plaintext
 Begin
     Calcular años = Fecha actual - fechaNacimiento
