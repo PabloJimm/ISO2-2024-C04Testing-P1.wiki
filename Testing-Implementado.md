@@ -60,6 +60,17 @@ Las pruebas se realizaron en dos grandes categorías:
 - **Certificación de inglés**: El sistema debe aceptar solo los valores válidos para la certificación de inglés y rechazar cualquier valor no permitido.
 - **Números de teléfono**: El sistema debe validar que el número de teléfono es un valor numérico y mostrar un error si se ingresa algo no numérico.
 
-## 5. Conclusión
+## 5. Capturas
+  ### 5.1 Captura JaCoCo
+![jacoco](https://github.com/user-attachments/assets/d8a155b8-6908-4526-8740-0416cd30b5e2)
+
+  ### 5.2 Captura JUNit
+![JUnit](https://github.com/user-attachments/assets/11d158a9-ab31-445a-8390-ab51464298d6)
+
+  ### 5.3 Captura Surefire
+![Surefire](https://github.com/user-attachments/assets/1761f8b2-083c-4229-aab6-d10a72c2c6dc)
+
+
+## 6. Conclusión
 
 La cobertura de pruebas incluye todos los casos posibles para la entrada de datos y la validación de la lógica en la clase `App`. El uso de pruebas unitarias y funcionales asegura que la clase maneje correctamente tanto las entradas válidas como las inválidas y que se obtenga la salida esperada en todos los casos. La estrategia de pruebas está orientada a garantizar que la clase funcione correctamente en una amplia variedad de situaciones, cubriendo tanto los casos típicos como los casos extremos.
