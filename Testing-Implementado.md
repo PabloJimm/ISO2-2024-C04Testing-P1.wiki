@@ -70,7 +70,3 @@ Las pruebas se realizaron en dos grandes categorías:
   ### 5.3 Captura Surefire
 ![Surefire](https://github.com/user-attachments/assets/1761f8b2-083c-4229-aab6-d10a72c2c6dc)
 
-
-## 6. Conclusión
-
-La cobertura de pruebas incluye todos los casos posibles para la entrada de datos y la validación de la lógica en la clase `App`. El uso de pruebas unitarias y funcionales asegura que la clase maneje correctamente tanto las entradas válidas como las inválidas y que se obtenga la salida esperada en todos los casos. La estrategia de pruebas está orientada a garantizar que la clase funcione correctamente en una amplia variedad de situaciones, cubriendo tanto los casos típicos como los casos extremos.
